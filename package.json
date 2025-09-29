@@ -1,0 +1,44 @@
+{
+  "name": "s9-templates",
+  "displayName": "s9-templates",
+  "description": "Highlighter for the custom templating syntax used in Studio9's .asp files.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "repository": {},
+  "contributes": {
+    "languages": [
+      {
+        "id": "s9-templates",
+        "aliases": [
+          "s9-templates"
+        ],
+        "extensions": [
+          ".xml"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "s9-templates",
+        "scopeName": "text.xml",
+        "path": "./syntaxes/s9-templates.tmLanguage.json"
+      }
+    ],
+    "themes": [
+      {
+        "label": "s9-templates",
+        "uiTheme": "vs-dark",
+        "path": "./themes/s9-templates.color-theme.json"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.104.0"
+  }
+}

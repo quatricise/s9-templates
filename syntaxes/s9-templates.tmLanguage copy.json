@@ -1,0 +1,50 @@
+{
+	"$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+	"name": "s9-templates",
+	"patterns": [
+		{ 
+			"include": "#template" 
+		},
+		{
+			"match": "<\\/?\\w+>",
+			"name": "entity.name.tag.xml"
+		}
+	],
+	"repository": {
+		"template": {
+			"name": "entity.name.tag",
+			"begin": "<TEMPLATE\\b[^>]*>",
+			"end": "</TEMPLATE>",
+			"patterns": [
+				{ "include": "#cdata" }
+			]
+		},
+		"cdata": {
+			"name": "constant.other.cdata",
+			"begin": "<!\\[CDATA\\[",
+			"end": "\\]\\]>",
+			"patterns": [
+				{ "include": "#commands" }
+			]
+		},
+		"commands": {
+			"name": "comment.block.command",
+			"begin": "<!--\\[@",
+			"end": "@]-->",
+			"patterns": [
+				{
+					"name": "keyword.operator",
+					"match": "(?<=<!--\\[@)(=|#|\\.)"
+				},
+				{
+					"name": "variable.parameter",
+					"match": "(?<=<!--\\[@[=#\\.]).*?(?=(<!--\\[@|@]-->))"
+				},
+				{
+					"include": "#commands"
+				}
+			]
+		}
+	},
+	"scopeName": "text.xml"
+}
