@@ -24,11 +24,29 @@
     {
       "scope": "constant.other.cdata.s9-templates",
       "settings": {
-        "foreground": "#ce6c5b"
+        "foreground": "#8d8d8d"
+      }
+    },
+    {
+      "scope": "punctuation.terminator.tag.s9-templates",
+      "settings": {
+        "foreground": "#8d8d8d"
       }
     },
     {
       "scope": "markup.raw.content.s9-templates",
+      "settings": {
+        "foreground": "#ce9178"
+      }
+    },
+    {
+      "scope": "string.quoted.parameter.s9-templates",
+      "settings": {
+        "foreground": "#ce9178"
+      }
+    },
+    {
+      "scope": "string.quoted.double.html.s9-templates",
       "settings": {
         "foreground": "#ce9178"
       }
@@ -41,6 +59,24 @@
     },
     {
       "scope": "entity.name.tag.template.s9-templates", 
+      "settings": {
+        "foreground": "#569cd6"
+      }
+    },
+    {
+      "scope": "entity.other.attribute-name.html.s9-templates", 
+      "settings": {
+        "foreground": "#9cdcfe"
+      }
+    },
+    {
+      "scope": "meta.tag.html.s9-templates", 
+      "settings": {
+        "foreground": "#569cd6"
+      }
+    },
+    {
+      "scope": "meta.tag.closing.html.s9-templates", 
       "settings": {
         "foreground": "#569cd6"
       }
@@ -60,7 +96,13 @@
     {
       "scope": "variable.parameter.s9-templates",
       "settings": {
-        "foreground": "#e7d28d"
+        "foreground": "#efdda4"
+      }
+    },
+    {
+      "scope": "text.inner.html.s9-templates",
+      "settings": {
+        "foreground": "#f7f7f7"
       }
     }
   ]
