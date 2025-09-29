@@ -1,5 +1,6 @@
 {
   "name": "s9-templates",
+  "publisher": "studio9",
   "displayName": "s9-templates",
   "description": "Highlighter for the custom templating syntax used in Studio9's .asp files.",
   "version": "0.0.1",

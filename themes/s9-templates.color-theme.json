@@ -1,68 +1,67 @@
 {
-  "name": "s9-templates",
+  "name": "S9 Templates",
   "colors": {},
-  "type": "dark",
   "include": "./dark_plus.json",
   "tokenColors": [
     {
       "scope": "comment.block.toplevel.s9-templates",
       "settings": {
-        "foreground": "#6A9955",
+        "foreground": "#6A9955"
       }
     },
     {
       "scope": "comment.block.command.s9-templates",
       "settings": {
-        "foreground": "#ce6c5b",
+        "foreground": "#ce6c5b"
       }
     },
     {
       "scope": "string.quoted.command.s9-templates",
       "settings": {
-        "foreground": "#ce9178",
+        "foreground": "#ce9178"
       }
     },
     {
       "scope": "constant.other.cdata.s9-templates",
       "settings": {
-        "foreground": "#ce6c5b",
+        "foreground": "#ce6c5b"
       }
     },
     {
       "scope": "markup.raw.content.s9-templates",
       "settings": {
-        "foreground": "#ce9178",
+        "foreground": "#ce9178"
       }
     },
     {
       "scope": "meta.embedded.html.s9-templates",
       "settings": {
-        "foreground": "#ce9178",
+        "foreground": "#ce9178"
       }
     },
     {
       "scope": "entity.name.tag.template.s9-templates", 
       "settings": {
-        "foreground": "#569cd6",
+        "foreground": "#569cd6"
       }
     },
     {
       "scope": "entity.other.attribute-name.s9-templates", 
       "settings": {
-        "foreground": "#9cdcfe",
+        "foreground": "#9cdcfe"
       }
     },
     {
       "scope": "keyword.operator.s9-templates",
       "settings": {
-        "foreground": "#569cd6",
+        "foreground": "#569cd6"
       }
     },
     {
       "scope": "variable.parameter.s9-templates",
       "settings": {
-        "foreground": "#e7d28d",
+        "foreground": "#e7d28d"
       }
-    },
+    }
   ]
 }
